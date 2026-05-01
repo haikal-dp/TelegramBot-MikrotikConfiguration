@@ -1,0 +1,19 @@
+{
+  "name": "botkimi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "botkimi.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "mikro-routeros": "^1.0.6",
+    "node-telegram-bot-api": "^0.67.0",
+    "qrcode": "^1.5.4"
+  }
+}

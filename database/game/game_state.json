@@ -1,0 +1,36 @@
+{
+  "5328648743_history": {
+    "winStreak": 0,
+    "loseStreak": 6,
+    "totalWins": 20,
+    "totalLosses": 27,
+    "totalDraws": 4,
+    "highestBet": 1e+35,
+    "totalWagered": 1e+35,
+    "sessionGames": 51,
+    "lastResults": [
+      "lose",
+      "lose",
+      "lose",
+      "lose",
+      "lose"
+    ]
+  },
+  "7289064324_history": {
+    "winStreak": 0,
+    "loseStreak": 2,
+    "totalWins": 0,
+    "totalLosses": 5,
+    "totalDraws": 1,
+    "highestBet": 25000,
+    "totalWagered": 43000,
+    "sessionGames": 6,
+    "lastResults": [
+      "lose",
+      "lose",
+      "draw",
+      "lose",
+      "lose"
+    ]
+  }
+}
