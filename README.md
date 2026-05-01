@@ -1,157 +1,149 @@
-# ?? Telegram Bot MikroTik Configuration
+🚀 Telegram Bot MikroTik Configuration
 
-Bot Telegram all-in-one untuk mengelola **MikroTik Router**, **Voucher Hotspot**, **PPPoE**, **Payment System (QRIS + Saldo)**, hingga **Game Blackjack** dalam satu sistem terintegrasi.
-
----
-
-## ?? KEUNGGULAN UTAMA
-
-? Full otomatisasi MikroTik via Telegram
-? Support **Hotspot Voucher & PPPoE Management**
-? Sistem **saldo & pembayaran (QRIS + manual)**
-? Monitoring router real-time (CPU, traffic, user)
-? Multi-role: **Admin & Customer**
-? Built-in **game Blackjack (demo & real bet)**
-? Notifikasi otomatis ke admin
-? Sistem scheduler (expired user otomatis)
+Bot Telegram all-in-one untuk mengelola MikroTik Router, Voucher Hotspot, PPPoE, Payment System (QRIS + Saldo), hingga Game Blackjack dalam satu sistem terintegrasi.
 
 ---
 
-## ?? FITUR LENGKAP
+🔥 KEUNGGULAN UTAMA
 
-### ?? 1. Voucher Hotspot
-
-* Generate voucher otomatis
-* Custom:
-
-  * jumlah voucher
-  * panjang kode
-* Harga dinamis + diskon (contoh 10 jam promo)
-* List voucher berdasarkan:
-
-  * profile
-  * comment
-* Hapus massal voucher (by comment)
-* Format output **siap print / copy**
+✅ Full otomatisasi MikroTik via Telegram
+✅ Support Hotspot Voucher & PPPoE Management
+✅ Sistem saldo & pembayaran (QRIS + manual)
+✅ Monitoring router real-time (CPU, traffic, user)
+✅ Multi-role: Admin & Customer
+✅ Built-in game Blackjack (demo & real bet)
+✅ Notifikasi otomatis ke admin
+✅ Sistem scheduler (expired user otomatis)
 
 ---
 
-### ?? 2. PPPoE Management
+🧠 FITUR LENGKAP
 
-* Lihat semua PPP secret
-* Tambah / edit / hapus PPPoE
-* Monitoring:
+🎫 1. Voucher Hotspot
 
-  * user aktif
-  * bandwidth usage
-* Auto disconnect user
-* Auto expired dengan scheduler
-* Renew / extend masa aktif
-* Detail lengkap:
-
-  * IP
-  * profile
-  * usage
-  * scheduler status
+- Generate voucher otomatis
+- Custom:
+  - jumlah voucher
+  - panjang kode
+- Harga dinamis + diskon (contoh 10 jam promo)
+- List voucher berdasarkan:
+  - profile
+  - comment
+- Hapus massal voucher (by comment)
+- Format output siap print / copy
 
 ---
 
-### ?? 3. Monitoring MikroTik
+🌐 2. PPPoE Management
 
-* CPU usage
-* Memory usage
-* Uptime
-* Interface traffic (real-time)
-* Queue monitoring
-* Hotspot user online
-
----
-
-### ?? 4. Sistem Saldo (Deposit)
-
-* Top up saldo user
-* Pembayaran via saldo
-* Riwayat transaksi
-* Global finance (admin)
-* Tambah / kurangi saldo manual
-* Tracking pemasukan & pengeluaran
+- Lihat semua PPP secret
+- Tambah / edit / hapus PPPoE
+- Monitoring:
+  - user aktif
+  - bandwidth usage
+- Auto disconnect user
+- Auto expired dengan scheduler
+- Renew / extend masa aktif
+- Detail lengkap:
+  - IP
+  - profile
+  - usage
+  - scheduler status
 
 ---
 
-### ?? 5. Payment System
+📡 3. Monitoring MikroTik
 
-* QRIS otomatis (generate QR code)
-* Verifikasi manual oleh admin
-* Support:
-
-  * pembayaran voucher
-  * top up saldo
-* Notifikasi ke admin:
-
-  * pembayaran masuk
-  * top up
-  * transaksi user
+- CPU usage
+- Memory usage
+- Uptime
+- Interface traffic (real-time)
+- Queue monitoring
+- Hotspot user online
 
 ---
 
-### ?? 6. Pembayaran Wifi (PPPoE)
+💰 4. Sistem Saldo (Deposit)
 
-* Cari akun PPPoE
-* Lihat masa aktif
-* Warning jika hampir expired
-* Bayar langsung via bot
-* Extend masa aktif otomatis
-
----
-
-### ?? 7. Game Blackjack (UNIK ??)
-
-* Mode:
-
-  * Demo (saldo virtual)
-  * Real (pakai saldo asli)
-* Sistem taruhan
-* UI interaktif
-* Terintegrasi dengan saldo user
+- Top up saldo user
+- Pembayaran via saldo
+- Riwayat transaksi
+- Global finance (admin)
+- Tambah / kurangi saldo manual
+- Tracking pemasukan & pengeluaran
 
 ---
 
-### ?? 8. Sistem Notifikasi
+💳 5. Payment System
+
+- QRIS otomatis (generate QR code)
+- Verifikasi manual oleh admin
+- Support:
+  - pembayaran voucher
+  - top up saldo
+- Notifikasi ke admin:
+  - pembayaran masuk
+  - top up
+  - transaksi user
+
+---
+
+📶 6. Pembayaran Wifi (PPPoE)
+
+- Cari akun PPPoE
+- Lihat masa aktif
+- Warning jika hampir expired
+- Bayar langsung via bot
+- Extend masa aktif otomatis
+
+---
+
+🎮 7. Game Blackjack (UNIK 🔥)
+
+- Mode:
+  - Demo (saldo virtual)
+  - Real (pakai saldo asli)
+- Sistem taruhan
+- UI interaktif
+- Terintegrasi dengan saldo user
+
+---
+
+🔔 8. Sistem Notifikasi
 
 Admin akan menerima:
 
-* Login panel
-* Voucher dibuat
-* Pembayaran user
-* Top up saldo
-* PPPoE renew
+- Login panel
+- Voucher dibuat
+- Pembayaran user
+- Top up saldo
+- PPPoE renew
 
 ---
 
-### ?? 9. Multi User System
+👥 9. Multi User System
 
-#### ?? Customer:
+👤 Customer:
 
-* Beli voucher
-* Cek saldo
-* Top up
-* Bayar wifi
-* Main game
+- Beli voucher
+- Cek saldo
+- Top up
+- Bayar wifi
+- Main game
 
-#### ?? Admin:
+👑 Admin:
 
-* Full control MikroTik
-* Kelola user
-* Monitoring
-* Keuangan global
+- Full control MikroTik
+- Kelola user
+- Monitoring
+- Keuangan global
 
 ---
 
-## ?? KONFIGURASI
+⚙️ KONFIGURASI
 
-Gunakan file `.env`:
+Gunakan file ".env":
 
-```
 BOT_TOKEN=YOUR_TELEGRAM_BOT_TOKEN
 BOT_PASSWORD=admin123
 ADMIN_CHAT_ID=YOUR_TELEGRAM_ID
@@ -162,80 +154,76 @@ MIKROTIK_USER=admin
 MIKROTIK_PASS=password
 
 QRIS_STRING=YOUR_QRIS_DATA
-```
 
 ---
 
-## ?? INSTALLASI
+📦 INSTALLASI
 
-```bash
 npm install
 node start.js
-```
 
 ---
 
-## ?? STRUKTUR PROJECT
+📁 STRUKTUR PROJECT
 
-```
 /database
   /game
   deposits.json
 start.js
 .env
-```
 
 ---
 
-## ?? KEAMANAN
+🔐 KEAMANAN
 
-* Login admin menggunakan password
-* Session management
-* Validasi input user
-* Filter data MikroTik
-* Notifikasi aktivitas penting
-
----
-
-## ? TEKNOLOGI
-
-* Node.js
-* node-telegram-bot-api
-* MikroTik RouterOS API
-* QR Code Generator
-* File-based database (JSON)
+- Login admin menggunakan password
+- Session management
+- Validasi input user
+- Filter data MikroTik
+- Notifikasi aktivitas penting
 
 ---
 
-## ?? CATATAN
+⚡ TEKNOLOGI
 
-* Pastikan MikroTik API aktif
-* Gunakan koneksi aman (VPN jika perlu)
-* Jangan expose BOT_TOKEN
-
----
-
-## ?? FUTURE UPDATE (IDE)
-
-* Auto payment gateway
-* Multi router support
-* Statistik user lebih detail
+- Node.js
+- node-telegram-bot-api
+- MikroTik RouterOS API
+- QR Code Generator
+- File-based database (JSON)
 
 ---
 
-## ????? DEVELOPER
+📌 CATATAN
 
-Bot ini dibuat untuk kebutuhan **ISP / RT RW Net / Hotspot bisnis** agar lebih otomatis dan efisien.
+- Pastikan MikroTik API aktif
+- Gunakan koneksi aman (VPN jika perlu)
+- Jangan expose BOT_TOKEN
 
 ---
 
-## ? SUPPORT
+💡 FUTURE UPDATE (IDE)
+
+- Web dashboard
+- Auto payment gateway
+- Multi router support
+- Statistik user lebih detail
+
+---
+
+👨‍💻 DEVELOPER
+
+Bot ini dibuat untuk kebutuhan ISP / RT RW Net / Hotspot bisnis agar lebih otomatis dan efisien.
+
+---
+
+⭐ SUPPORT
 
 Kalau project ini membantu:
 
-* ? Star repository
-* Fork & develop lebih lanjut
+- ⭐ Star repository
+- Fork & develop lebih lanjut
 
 ---
 
-?? **All-in-One MikroTik Automation via Telegram**
+🔥 All-in-One MikroTik Automation via Telegram
